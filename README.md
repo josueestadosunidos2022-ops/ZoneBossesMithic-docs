@@ -1,5 +1,19 @@
 # ZoneBossesMithic
 
+## 1.6.0
+
+### English
+
+The legendary path leads to the Eclipse Sovereign, with new legendary equipment and crafting materials. The Mythic Forge provides the integration used by ZoneForja. Install the same JAR on the Forge 1.20.1 server and every client (Java 17).
+
+### Español
+
+La progresión legendaria lleva al Soberano del Eclipse y añade equipo legendario y materiales de fabricación. La Forja Mítica incorpora la integración de ZoneForja. Instala el mismo JAR en el servidor Forge 1.20.1 y todos sus clientes (Java 17).
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/zonebossesmithic)
+
+## Earlier documentation / Documentación anterior
+
 ## ZoneBossesMithic 1.2.1 · Compatibility fix / Corrección de compatibilidad
 
 ### English
