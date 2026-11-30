@@ -1,5 +1,19 @@
 # ZoneBossesMithic
 
+## 1.7.0
+
+### English
+
+Explore the outer End islands to summon the Purpur Colossus and the Stellar Weaver. Each boss has its own structure, summoning seal and combat phases. Install the same JAR on the Forge 1.20.1 server and clients.
+
+### Español
+
+Explora las islas exteriores del End para invocar al Coloso de Púrpura y a la Tejedora Estelar. Cada jefe tiene su propia estructura, sello de invocación y fases de combate. Instala el mismo JAR en el servidor Forge 1.20.1 y en los clientes.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/minecraft/mc-mods/zonebossesmithic/files)
+
+## Previous documentation / Documentación anterior
+
 ## 1.6.0
 
 ### English
